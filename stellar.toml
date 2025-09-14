@@ -6,8 +6,8 @@ ACCOUNTS=[
 
 DOCUMENTATION = {
   ORG_NAME="ONE Humanity",
-  ORG_URL="https://<https://github.com/Jonasdriessen/onehumanity-site>",
-  ORG_LOGO="https://<https://github.com/Jonasdriessen/onehumanity-site/one_badge_teal_v5_512.png>",
+  ORG_URL="https://<https://jonasdriessen.github.io/onehumanity-site/>",
+  ORG_LOGO="https://<https://jonasdriessen.github.io/onehumanity-site/one_badge_teal_v5_512.png>",
   ORG_DESCRIPTION="ONE Humanity Token on Stellar Testnet: 1% naar Humanity Fund, maandelijkse UBI (claim)."
 }
 
@@ -19,7 +19,7 @@ CURRENCIES=[
     desc="1% van elke transfer gaat automatisch naar het Humanity Fund. UBI: 1x/maand claim (pilot op testnet).",
     is_unlimited=true,
     display_decimals=2,
-    image="https://<https://github.com/Jonasdriessen/onehumanity-site/one_badge_teal_v5_512.png>",
+    image="https://<https://jonasdriessen.github.io/onehumanity-site/one_badge_teal_v5_512.png>",
     status="test"
   }
 ]
